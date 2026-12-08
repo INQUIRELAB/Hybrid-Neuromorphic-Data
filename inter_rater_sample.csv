@@ -1,0 +1,36 @@
+doi,evaluation_scope,stratum,rater1_tier,rater2_tier,rater1_pure_cmos,rater2_pure_cmos,rater1_Ac,rater2_Ac,rater1_Ev,rater2_Ev,rater1_Eb,rater2_Eb,rater1_En,rater2_En,rater1_screen,rater2_screen
+10.1186/s40580-024-00432-7,Primary configuration,Stratified,T5,T5,0,0,0,0,0,0,0,0,0,0,NA,NA
+10.1038/s41467-020-16108-9,Primary configuration,Edge case,T2,T4,0,0,1,1,1,1,1,1,0,0,P1,NA
+10.1038/s41467-025-61025-4,Primary configuration,Edge case,T1,T1,0,0,1,1,1,1,1,1,0,0,P2,P2
+10.1038/s41586-021-04196-6,MRAM resistance-sum crossbar for a recycled two-layer binary perceptron,Stratified,T1,T1,0,0,1,1,1,1,1,1,0,0,P3,P1
+10.1109/lssc.2024.3465595,Primary configuration,Stratified,T1,T1,0,0,1,1,1,1,1,1,0,0,P3,P2
+10.1038/s41586-023-06337-5,multi-unit analog-AI RNNT system,Stratified,T1,T1,0,0,1,1,1,1,1,1,0,0,P3,P1
+10.1038/s41467-020-20519-z,Primary configuration,Stratified,T2,T4,0,0,1,1,0,0,0,0,0,0,P1,NA
+10.1038/s41377-024-01519-w,Primary configuration,Stratified,T2,T2,0,0,0,0,0,0,0,0,0,1,NA,NA
+10.1038/s41467-020-15249-1,FTJ multilayer-perceptron,Edge case,T4,T4,0,0,1,1,0,1,0,1,1,1,NA,NA
+10.1038/s41928-023-01010-1,Primary configuration,Edge case,T1,T1,0,0,1,1,1,1,1,1,0,0,P3,P1
+10.1002/adfm.202404679,SAF-STDP spiking neural network,Stratified,T4,T4,0,0,1,1,0,0,0,0,0,0,NA,NA
+10.1038/s41928-019-0270-x,bilayer PCA and classifier memristor-CMOS network,Edge case,T1,T1,0,0,1,1,1,1,1,1,1,1,PASS,PASS
+10.1109/ted.2022.3227890,Primary configuration,Stratified,T2,T2,0,0,0,0,0,0,0,0,1,1,NA,NA
+10.1038/s41467-025-60644-1,CGST PCM,Stratified,T2,T3,0,0,0,0,0,1,0,1,1,1,NA,NA
+10.1038/s44310-025-00088-z,Primary configuration,Stratified,T5,T5,0,0,0,0,0,0,0,0,0,0,NA,NA
+10.1038/s41586-023-06558-8,Primary configuration,Edge case,T1,T1,0,0,1,1,1,1,1,1,0,0,PASS,PASS
+10.1038/s41467-025-61576-6,Primary configuration,Edge case,T1,T1,1,1,1,0,1,1,1,1,0,0,NA,NA
+10.1038/s41598-019-51606-x,CMOS-memtransistor hybrid population-coding wake-up framework (TAB chips + MoS2 floating-gate synaptic memtransistor + SOUL),Stratified,T3,T4,0,0,0,1,1,1,1,1,0,0,NA,NA
+10.1109/access.2021.3063437,Primary configuration,Stratified,T1,T2,0,0,0,0,0,0,0,0,1,0,NA,NA
+10.1002/adma.201604310,Li-ion synaptic transistor for analog computation (LISTA),Stratified,T3,T3,0,0,0,0,0,1,0,1,1,1,NA,NA
+10.1038/s41586-020-2038-x,WSe2 neural-network image-sensor autoencoder,Stratified,T2,T2,0,0,0,1,0,0,0,0,0,0,NA,P1
+10.1038/s41586-019-1157-8,scaled multilayer photonic language-identification,Stratified,T4,T4,0,0,1,1,0,0,0,0,0,0,NA,NA
+10.1038/s41566-021-00796-w,Primary configuration,Edge case,T2,T2,0,0,1,1,1,1,1,1,0,0,PASS,PASS
+10.1109/ted.2022.3216973,Primary configuration,Stratified,T2,T2,0,0,1,1,0,0,0,0,1,1,P1,P1
+10.1126/science.ade8450,Primary configuration,Stratified,T2,T2,0,0,1,1,1,1,1,1,0,0,P2,P1
+10.1126/sciadv.abg8836,homotypic SONOS neurons and synapses,Stratified,T3,T4,0,0,0,1,1,1,1,1,0,0,NA,NA
+10.1038/s41467-018-04933-y,multi-PCM ANN,Stratified,T4,T4,0,0,1,1,0,1,0,1,0,0,NA,NA
+10.1038/s44335-025-00023-7,Primary configuration,Stratified,T5,T5,0,0,0,0,0,0,0,0,0,0,NA,NA
+10.1038/s41467-022-30519-w,Wafer-scale solution-processed 2D MoS2 analog memristor array with a 3-layer CNN,Stratified,T2,T4,0,0,1,1,0,0,0,0,1,1,P1,NA
+10.3389/fnins.2022.795876,Primary configuration,Stratified,T1,T1,1,1,1,1,0,0,0,0,0,0,NA,NA
+10.1038/s41467-023-44365-x,Primary configuration,Stratified,T1,T4,0,0,1,1,1,1,1,1,0,0,P1,NA
+10.1038/s41467-022-28303-x,ResNet-18 FTJ,Edge case,T4,T4,0,0,1,1,0,1,0,1,1,1,NA,NA
+10.1038/s41467-024-51609-x,Crossmodal in-sensor spiking reservoir computing system,Stratified,T4,T4,0,0,1,1,0,1,0,1,1,1,NA,NA
+10.1038/ncomms3072,Primary configuration,Edge case,T2,T2,0,0,1,1,0,0,0,0,0,0,P2,P2
+10.1038/s44306-024-00027-2,Primary configuration,Stratified,T3,T3,0,0,0,0,0,0,0,0,0,0,NA,NA
